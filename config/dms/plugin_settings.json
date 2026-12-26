@@ -1,0 +1,48 @@
+{
+  "quickCapture": {
+    "enabled": true
+  },
+  "niriDS": {
+    "enabled": true
+  },
+  "clipboardPlus": {
+    "enabled": true
+  },
+  "orbitBluetooth": {
+    "enabled": true,
+    "keysReturned": true
+  },
+  "calculator": {
+    "enabled": true,
+    "trigger": "="
+  },
+  "aiOverviewControl": {
+    "enabled": true
+  },
+  "dankSoftwareDepot": {
+    "enabled": true,
+    "seenVersion": "2.8.1",
+    "updatesSnapshot": {
+      "ts": 1798243152,
+      "packages": []
+    },
+    "hideWhenUpToDate": true,
+    "showRuntimes": true,
+    "confirmBeforeUpdate": true,
+    "pillOpensWindow": false,
+    "tintAppIcons": false
+  },
+  "wallpaperCarousel": {
+    "enabled": true,
+    "wallpaperDirectory": "/home/zero/Pictures/wallpapers"
+  },
+  "dankPomodoroTimer": {
+    "enabled": true
+  },
+  "dankKDEConnect": {
+    "enabled": true
+  },
+  "gazeAuth": {
+    "enabled": true
+  }
+}

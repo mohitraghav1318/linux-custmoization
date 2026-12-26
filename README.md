@@ -1,31 +1,29 @@
 # linux-customization
 
-My Linux desktop customization files.
+Backup of my Ubuntu desktop: niri, DMS (Dux Modular Shell) 2.2, and Ghostty.
 
-## Ghostty + pywal ("Frosted Night")
+| Folder | Goes to | Holds |
+|---|---|---|
+| `config/niri/` | `~/.config/niri/` | niri config, keybinds, displays, window rules |
+| `config/dms/` | `~/.config/dms/` | DMS settings, plugin settings, plugin lock file |
+| `config/ghostty/` | `~/.config/ghostty/` | Terminal config |
+| `zsh/zshrc` | `~/.zshrc` | Shell config (added by the first `./backup.sh` run) |
 
-Glass-style Ghostty terminal whose colors follow the wallpaper.
+## Update the backup
 
-| File | Goes to |
-|------|---------|
-| `ghostty/config.ghostty` | `~/.config/ghostty/config.ghostty` |
-| `wal/templates/ghostty-colors` | `~/.config/wal/templates/ghostty-colors` |
+`./backup.sh` copies the current configs here. It only reads the live files,
+and stops if it finds something that looks like a key or password.
+Check `git diff`, then commit and push.
 
-### Setup
+## Restore after a reinstall
 
-```sh
-sudo apt install -y pipx
-pipx install pywal16
-mkdir -p ~/.config/ghostty ~/.config/wal/templates
-cp ghostty/config.ghostty ~/.config/ghostty/
-cp wal/templates/ghostty-colors ~/.config/wal/templates/
-wal -i /path/to/wallpaper.png
-```
+1. Install niri, DMS, Ghostty, zsh, zsh-autosuggestions, zsh-syntax-highlighting and Powerlevel10k.
+2. Run `./restore.sh`. It saves any existing files before replacing them.
+3. Run `dms plugins restore config/dms/plugins.lock.json` to reinstall the plugins.
+4. Log out and back in.
 
-Reload Ghostty with `Ctrl + Shift + ,`. Re-run `wal -i <image>` whenever the wallpaper changes.
+## Not included
 
-### Notes
-
-- Ghostty loads `~/.cache/wal/ghostty-colors` through `config-file`, so colors persist across restarts.
-- `background-blur` only has an effect when the compositor supports it (KDE Plasma, or GNOME 51+ with `ext-background-effect-v1`). On stock GNOME 50 the window is just transparent unless an extension like Blur my Shell is used.
-- Font: JetBrainsMono Nerd Font (falls back to the default if missing).
+- Wallpapers. The carousel plugin expects them in `~/Pictures/wallpapers`.
+- Plugin code, which is reinstalled from the lock file.
+- Wallpaper-generated colours, which DMS creates again.

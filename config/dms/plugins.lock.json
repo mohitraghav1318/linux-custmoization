@@ -1,0 +1,57 @@
+{
+  "lockfileVersion": 1,
+  "plugins": {
+    "aiOverviewControl": {
+      "repo": "https://github.com/bernardopg/AiOverviewControl",
+      "commit": "b79664987fc648c1fcef492c5921927367d1f619"
+    },
+    "calculator": {
+      "repo": "https://github.com/rochacbruno/DankCalculator",
+      "commit": "de63b2a40b823d6c08fb17dcf772251cf697e1e6"
+    },
+    "cavaVisualizer": {
+      "repo": "https://github.com/ernestowgg/cava-visualizer",
+      "commit": "2d08bef95bc7cd170ad5730a27791c9af6d80a52"
+    },
+    "dankKDEConnect": {
+      "repo": "https://github.com/duxlabs-dev/dux-plugins",
+      "path": "DankKDEConnect",
+      "commit": "6c492c222574ce56b044efac94eae397d6e773ff"
+    },
+    "dankPomodoroTimer": {
+      "repo": "https://github.com/duxlabs-dev/dux-plugins",
+      "path": "DankPomodoroTimer",
+      "commit": "6c492c222574ce56b044efac94eae397d6e773ff"
+    },
+    "dankSoftwareDepot": {
+      "repo": "https://github.com/vinceecniv/DuxSoftwareDepot",
+      "commit": "3937ca6c9ede362a10122050621e98ef9829c081"
+    },
+    "gazeAuth": {
+      "repo": "https://github.com/arqueon/dms-gaze-auth",
+      "commit": "5f9dbb5a645d7ee84e9d75ab3a5d164f10781a9f"
+    },
+    "modernClock": {
+      "repo": "https://github.com/beefsizzle/ModernClockDMS",
+      "commit": "0d11d9fb560547a2589d59e456598f7c94847bae"
+    },
+    "niriDS": {
+      "repo": "https://github.com/hthienloc/dms-plugins",
+      "path": "niriDS",
+      "commit": "4d4080c414505eaca9e9b2c9736614d3df4c45ad"
+    },
+    "orbitBluetooth": {
+      "repo": "https://github.com/lung595/orbitBluetooth",
+      "commit": "c9bc9ee8aab82d8e84a17ab1be62cf375f07d8f7"
+    },
+    "quickCapture": {
+      "repo": "https://github.com/hthienloc/dms-plugins",
+      "path": "quickCapture",
+      "commit": "4d4080c414505eaca9e9b2c9736614d3df4c45ad"
+    },
+    "wallpaperCarousel": {
+      "repo": "https://github.com/motor-dev/wallpaperCarousel",
+      "commit": "319ee2fb0f851a8efe35870470d5f193669a042d"
+    }
+  }
+}
